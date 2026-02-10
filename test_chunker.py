@@ -33,7 +33,7 @@ class TestChunkDataframe:
         assert len(chunks) == 6
 
         # Все чанки >= min_size
-        for chunk in chunks:  # Вообще, как вариант тут должно быть chunks[:-1], т.к. последний чанк может быть < min_size
+        for chunk in chunks:
             assert len(chunk) >= 2
 
         # Проверяем что даты не пересекаются
