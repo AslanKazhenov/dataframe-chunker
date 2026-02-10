@@ -10,9 +10,9 @@ def chunk_dataframe_by_date(
     """
     Разбиваем dataframe по датам на чанки
 
-    Аргумента:
+    Аргументы:
     df - pandas Dataframe
-    min_chunk_size - минимальный размер чанка (есть проверка на >= 1)
+    min_chunk_size - минимальный размер чанка
     date_column - колонка с датой
     """
 
